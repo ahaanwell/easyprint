@@ -47,7 +47,7 @@ export default function TermsConditionsPage() {
           </ul>
 
           <p className="mb-4 leading-relaxed">
-            These Terms govern all interactions between you and EasyPrint, including access to and use of our software, subscription-based services, support features, and all related materials, documentation, and content (collectively referred to as “Services”) provided via our official website at <a href="https://www.easyconnectnow.com" className="text-sky-700 underline">https://www.easyconnectnow.com/</a> or any associated subdomains, partner portals, or customer support centers.
+            These Terms govern all interactions between you and EasyPrint, including access to and use of our software, subscription-based services, support features, and all related materials, documentation, and content (collectively referred to as “Services”) provided via our official website at <a href="https://www.easyprints.vercel.app" className="text-sky-700 underline">https://www.easyprints.vercel.app/</a> or any associated subdomains, partner portals, or customer support centers.
           </p>
 
           <p className="mb-4 leading-relaxed">
@@ -61,7 +61,7 @@ export default function TermsConditionsPage() {
 
           <h3 className="text-xl font-bold mt-6 mb-3">Linked Policies</h3>
           <p className="mb-4 leading-relaxed">
-            These Terms incorporate our <a href="https://www.easyconnectnow.com/privacy-policy/" className="text-sky-700 underline">Privacy Policy</a> by reference. The Privacy Policy outlines how EasyPrint collects, uses, and safeguards personal data, cookies, and other user-related information.
+            These Terms incorporate our <a href="https://www.easyprints.vercel.app/privacy-policy/" className="text-sky-700 underline">Privacy Policy</a> by reference. The Privacy Policy outlines how EasyPrint collects, uses, and safeguards personal data, cookies, and other user-related information.
           </p>
 
           <h3 className="text-xl font-bold mt-6 mb-3">
@@ -517,12 +517,12 @@ export default function TermsConditionsPage() {
           <p>
             Patents: Our services may be protected by patents. For details, visit:{" "}
             <a
-              href="https://www.easyconnectnow.com/"
+              href="https://www.easyprints.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-blue-600 underline"
             >
-              https://www.easyconnectnow.com/
+              https://www.easyprints.vercel.app/
             </a>
           </p>
 
@@ -592,7 +592,7 @@ export default function TermsConditionsPage() {
       </p>
       <ul className="list-disc ml-8 mb-4 space-y-2">
         <li>Verifying your identity on our websites so we can deliver the services you requested</li>
-        <li>Preserving data you've provided, like items in your shopping cart on https://www.easyconnectnow.com</li>
+        <li>Preserving data you've provided, like items in your shopping cart on https://www.easyprints.vercel.app</li>
         <li>Delivering the websites and services you use on EasyPrint</li>
         <li>Remembering your preferences or where you left off when using an EasyPrint website</li>
         <li>Monitoring how you use EasyPrint websites to improve them, tailoring the experience to your interests, and conducting market research</li>
